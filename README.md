@@ -24,6 +24,10 @@
 - Node.js версии 14 или выше
 - npm
 
+## Пример работы
+
+[![asciicast](https://asciinema.org/a/weA59Di9tWmXPnNS.svg)](https://asciinema.org/a/weA59Di9tWmXPnNS)
+
 ## Установка и запуск
 
 ```bash
