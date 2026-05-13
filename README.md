@@ -27,7 +27,7 @@
 ## Установка и запуск
 
 ```bash
-git clone git@github.com:Vokaloi/js-task-tracker.git
+git clone https://github.com/Vokaloi/js-task-tracker.git
 cd js-task-tracker
 npm install
 node index.js
